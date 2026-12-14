@@ -94,6 +94,7 @@ function About() {
             </GatewayFlow>
             <figcaption className="flow-caption">
               <span>Kafka</span>
+              <span>Distributed System</span> ̰
               <span>Redis</span>
               <span>AWS SQS/SNS</span>
               <span>REST APIs</span>
